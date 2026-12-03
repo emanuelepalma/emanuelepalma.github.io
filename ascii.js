@@ -1130,6 +1130,96 @@
     prep(); apply(); requestAnimationFrame(loop);
   }
 
+  /* ---------- contact: ASCII QR codes (matrices precomputed, payloads real) ---------- */
+  var QRS = {"vcard":{"payload":"BEGIN:VCARD\nVERSION:3.0\nFN:Emanuele Palma\nN:Palma;Emanuele;;;\nEMAIL:palma.emanuele13@gmail.com\nURL:https://emanuelepalma.github.io\nEND:VCARD","rows":["1111111000101101101110011111111011010100101111111","1000001000101101110011111000101101010011101000001","1011101010000101101101001100110001000001101011101","1011101011110001110000010100000100111101001011101","1011101011011101101111111111001010000000001011101","1000001011001010001010100011010001010010001000001","1111111010101010101010101010101010101010101111111","0000000011100100010110100011000110100111000000000","1011111000101110000011111110010001111101101111100","0000100001000001101100000100001110011100001101000","1100001011011100001100010011010010101011000000011","1001000100000001111100000011010011011100000010001","1011011111111010010101111100001000111111100101110","1010100011000010011001010101101110000100011001001","0111111110110110010100010001110001101011011111011","1000100010011110010001000001001101100011000110000","0001101011010101001010011111010101111001100001101","1010000001000000011100001001011010011100011010010","1010101000111110010100001111001011000111011110011","1101000010100010000100010000101101100100111110011","0100001001110101010011111100001100001000011001011","1010100100101000000100100001001100001000001010100","1010111111101101000011111110001101010000111110011","1111100011010111011111100011000110000001100010011","1010101011001110001101101010010000011101101011110","0001100010001100110100100010001100011001100010100","1111111110110011000000111110101101110110111111111","0111110100010001010000010100100110111110110110011","1000001111001000001001111111000000111101110010101","0000110011011010011111101101111010011101000101001","0010011101101100101010111100100011111010011100011","1000000000011010011110001011001110000101100110001","0111111110100101111110100111011000011101111011110","0011110011000001100100001001011000000100000100000","0110011110010111001011110000011101010011011100111","0011100001011111110110010110100100100010101100001","0010001001101011101011110010000100111011101001010","0101000100111100011001011011011010011101001101000","0100011111111011010100100000001011000101011010011","0111000011000000111000000011000010000011100011011","1110001100100101101010111110000100011111111111011","0000000010101100001001100010011000011100100010000","1111111001000000110100101010001111111000101010011","1000001010111001111101100011000110101001100010001","1011101011011100000100111110001000011101111111101","1011101011001010100001100111111011000101101000101","1011101010000100010101011010010111011010011101000","1000001000100001001000011111001000100000101100001","1111111010001001000010001000000101101010010011111"]},"email":{"payload":"mailto:palma.emanuele13@gmail.com?subject=Let%27s%20keep%20talking&body=Hi%20Emanuele%2C%0A%0A","rows":["11111110011100011110001000110011001111111","10000010011000111010011110011110001000001","10111010000100110010000100110100101011101","10111010001011000111110001011000101011101","10111010011111110010101111111000001011101","10000010101000100001011001011001001000001","11111110101010101010101010101010101111111","00000000001100011100110110101111000000000","10010110100010000000010111101000010100000","01011100111111011101110011001100101100101","10111110010111111111001001000001110000110","11010100000011011000111011101011100000111","11101111101100111110011011111100101000010","00111000101101000110000110110001010000110","11010110101000011100101011001010111001011","10011001000010010111010011010110010100000","00110110011101110101011100000101110101010","10001000101000111000100101100000011100111","11011111000111011010110000100010010011111","11111000010011001111001100000100000011001","11100010000110111110000000001100111101101","00101000100100000110000010001000111000011","10011110110000100101001001001001000010110","01111101001000011010110011011000010110111","00000011011110001100010001001101011100010","00111100110100001101011011001101100100010","10001111110101010110111110100010011011011","10111100100100101101010011110100000000000","00001010111001000101110101001100100001000","01000000010010101101001000100101001100011","10100010010110100001101001000010110000111","00110000011101101111110100110111000010000","10000111110101001001111101101000111110100","00000000111101011000010010001101100011011","11111110011111100101000010000010101011110","10000010111100100101011010101010100011100","10111010001010011000001010011110111110010","10111010101100110001110010000000011111001","10111010000101111110100110001101010011011","10000010011000000110111111100110101000010","11111110110110110111010110010101110001010"]},"site":{"payload":"https://emanuelepalma.github.io","rows":["11111110111111010011001111111","10000010111101010101101000001","10111010100101011000001011101","10111010110100110011001011101","10111010100001001011001011101","10000010010000101001101000001","11111110101010101010101111111","00000000101001001101100000000","01101011011011011111001011111","01011100001001110000111001001","10011010001011100100100001111","00000101000111101101011010010","10111110011000000101101100000","01100000111011111010111100011","11110111001000100100011100111","00011001011101100101101100010","00000011001101001100111001001","00100001010001110100111100111","10011010000111001000110110111","01101100101110010111101100001","10101110011111101100111110010","00000000110010101001100010001","11111110110110001011101010111","10000010000110111110100010000","10111010110101111100111111011","10111010011100110100110010100","10111010110110100001000111101","10000010110010101110111100010","11111110010111111101111010011"]},"linkedin":{"payload":"https://www.linkedin.com/in/emanuelepalma13/","rows":["111111101010011010111101001111111","100000100101101010100100101000001","101110100101100000111100001011101","101110100110000010110011001011101","101110101101010110100001001011101","100000101110101111101100001000001","111111101010101010101010101111111","000000000011100100011110000000000","011111110000011111010010100110001","101010001100001101110101001101101","100010111001000111000100100010110","000001011110010111111111010011111","110110101110010000010011110111011","011111011011100011110001001000011","111111101010101110001010111001110","100000000111010100110100011011100","001111101011110111000011110110001","011010000010001110111001111101101","000001111001010000001110011110100","010010010101011010000101001111110","001111101100110001111010110111011","100010010000001000010001011001001","100100101010110011001000010000010","101100010000101101100110011000100","100101101111011101000010111110011","000000001001001110011001100010101","111111101101100101000111101010110","100000101101010110001111100011111","101110101110111110101010111111011","101110101011010100110101010011001","101110101101101101001111111101000","100000101100100100100110010011100","111111100010001010100011110100010"]}};
+  function initQR() {
+    var cv = $('#qr'); if (!cv) return;
+    var ctx = cv.getContext('2d'), capEl = $('#qr-cap'), cmdEl = $('#qr-cmd'), openA = $('#qr-open'), stEl = $('#qr-status'), tabs = $$('.qrtab'), w = watch(cv);
+    var INFO = {
+      vcard: ['Scan to save me in your contacts. I promise not to ring.', 'contacts add "Emanuele Palma"', 'Save contact file'],
+      email: ['Scan to open a drafted email. Subject line included, small talk optional.', 'echo "Let\'s keep talking" | mail -s "Hello" palma.emanuele13@gmail.com', 'Open email draft'],
+      site: ['Scan to skip the typing. Thumbs get tired.', 'open https://emanuelepalma.github.io', 'Open the website'],
+      linkedin: ['Scan to connect. No opinions about pineapple on pizza required.', 'open https://www.linkedin.com/in/emanuelepalma13/', 'Open LinkedIn']
+    };
+    var plain = false, GLC = '#65D0F4', GL = '#%@&$8*+=', LIGHT = '#0F1626', key = 'vcard', pend = null, mods = [], n = 0, W = 0, tIn0 = Infinity, tOut0 = null, dirty = true, ptr = { x: -99, y: -99 }, last = 0, cols = [];
+    function size() { var r = cv.getBoundingClientRect(); if (!r.width) return false; var d = Math.min(2, window.devicePixelRatio || 1); W = r.width; cv.width = cv.height = Math.round(W * d); ctx.setTransform(d, 0, 0, d, 0, 0); dirty = true; return true; }
+    function load(k) {
+      key = k; var rows = QRS[k].rows; n = rows.length; mods = [];
+      for (var j = 0; j < n; j++) for (var i = 0; i < n; i++) mods.push({ i: i, j: j, on: rows[j][i] === '1', jit: Math.random() * 1.4, g: GL[(i * 7 + j * 13) % GL.length] });
+      cols = []; for (var c = 0; c < n + 8; c++) cols.push({ sp: 5 + Math.random() * 9, off: Math.random() * 60 });
+    }
+    function set(k, first) {
+      var now = performance.now() / 1000;
+      if (first || RM) { load(k); } else { tOut0 = now; tIn0 = now + 0.45; pend = k; }
+      dirty = true;
+      var f = INFO[k]; if (capEl) capEl.textContent = f[0]; if (cmdEl) cmdEl.textContent = f[1];
+      if (openA) { openA.textContent = f[2]; openA.removeAttribute('download'); if (k === 'vcard') { openA.href = 'data:text/vcard;charset=utf-8,' + encodeURIComponent(QRS.vcard.payload); openA.setAttribute('download', 'emanuele-palma.vcf'); } else openA.href = QRS[k].payload; }
+      tabs.forEach(function (b) { var on = b.getAttribute('data-k') === k; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; });
+    }
+    function draw(t) {
+      if (pend && t >= tIn0) { load(pend); pend = null; }
+      var cs = W / (n + 8), ox = cs * 4, N8 = n + 8, i, m, c, r, x, y, sweepY, build = false;
+      if (RM) sweepY = W + 1;
+      else if (tIn0 === Infinity) sweepY = 0;
+      else if (t < tIn0) sweepY = tOut0 === null ? 0 : W * (1 - Math.pow(clamp((t - tOut0) / 0.4, 0, 1), 2));
+      else { var p = clamp((t - tIn0) / 1.9, 0, 1); sweepY = W * (p < 1 ? (p * p * (3 - 2 * p) * 0.35 + p * 0.65) : 1); build = p < 1; }
+      ctx.fillStyle = '#0A101D'; ctx.fillRect(0, 0, W, W);
+      if (sweepY > 0) { ctx.fillStyle = LIGHT; ctx.fillRect(0, 0, W, Math.min(W, sweepY)); }
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = '600 ' + (cs * 0.8) + 'px "JetBrains Mono",monospace';
+      /* glyph rain below the developing edge */
+      if (!RM && sweepY < W) {
+        for (c = 0; c < N8; c++) {
+          var head = (t * cols[c].sp + cols[c].off) % (N8 + 12);
+          for (r = Math.max(0, Math.ceil(head - 9)); r <= Math.min(N8 - 1, head); r++) {
+            y = r * cs; if (y + cs / 2 < sweepY) continue;
+            var dd = head - r, al = dd < 1 ? 1 : (1 - dd / 9) * 0.75;
+            ctx.fillStyle = dd < 1 ? '#F2F7A0' : 'rgba(101,208,244,' + al.toFixed(2) + ')';
+            ctx.fillText(GL[(Math.random() * GL.length) | 0], c * cs + cs / 2, y + cs / 2);
+          }
+        }
+      }
+      /* the code: modules develop as the edge passes */
+      for (i = 0; i < mods.length; i++) {
+        m = mods[i]; x = ox + m.i * cs; y = ox + m.j * cs;
+        var rel = sweepY - (y + m.jit * cs);
+        if (rel < 0) continue;
+        if (rel < cs * 3.2) {
+          if (m.on) { ctx.fillStyle = '#F2F7A0'; ctx.fillRect(x, y, cs + 0.4, cs + 0.4); ctx.fillStyle = rel < cs * 1.2 ? '#2373F4' : '#65D0F4'; ctx.fillText(GL[(Math.random() * GL.length) | 0], x + cs / 2, y + cs / 2 + 0.5); }
+          else if (Math.random() < 0.5) { ctx.fillStyle = 'rgba(101,208,244,.7)'; ctx.fillText(GL[(Math.random() * GL.length) | 0], x + cs / 2, y + cs / 2); }
+          continue;
+        }
+        if (m.on) {
+          ctx.fillStyle = '#F2F7A0'; ctx.fillRect(x, y, cs + 0.4, cs + 0.4);
+          var d = Math.hypot(x + cs / 2 - ptr.x, y + cs / 2 - ptr.y), near = d < cs * 4;
+          if (!plain || near) { ctx.fillStyle = near ? '#2373F4' : GLC; ctx.fillText(near ? GL[((m.i + m.j + (t * 8 | 0)) % GL.length)] : m.g, x + cs / 2, y + cs / 2 + 0.5); }
+        }
+      }
+      /* developing edge and idle sweep */
+      if (!RM && sweepY > 1 && sweepY < W - 1) {
+        var gr = ctx.createLinearGradient(0, sweepY - cs * 3.5, 0, sweepY); gr.addColorStop(0, 'rgba(101,208,244,0)'); gr.addColorStop(1, 'rgba(101,208,244,.5)');
+        ctx.fillStyle = gr; ctx.fillRect(0, sweepY - cs * 3.5, W, cs * 3.5); ctx.fillStyle = '#FFFFFF'; ctx.fillRect(0, sweepY - 1, W, 2);
+      } else if (!RM && !build && tIn0 !== Infinity && !pend) {
+        var sl = ((t - tIn0 - 2) % 7) / 7; if (sl > 0) { var sy = ox + sl * n * cs; ctx.fillStyle = 'rgba(255,255,255,.3)'; ctx.fillRect(ox, sy - 1, n * cs, 2); }
+      }
+    }
+    function loop(ts) {
+      requestAnimationFrame(loop); if (!w.vis || document.hidden) { dirty = true; return; }
+      var t = performance.now() / 1000; if (tIn0 === Infinity && !RM) tIn0 = t + 0.6;
+      if (RM) { if (dirty) { draw(t); dirty = false; } return; }
+      if (ts - last < 28) return; last = ts; draw(t);
+    }
+    cv.addEventListener('pointermove', function (e) { var r = cv.getBoundingClientRect(); ptr.x = e.clientX - r.left; ptr.y = e.clientY - r.top; });
+    cv.addEventListener('click', function () { plain = !plain; var h = $('#qr-hint'); if (h) h.textContent = plain ? 'Plain mode on. Click the code to bring the glyphs back.' : 'Camera struggling? Click the code for plain mode.'; dirty = true; });
+    cv.addEventListener('pointerleave', function () { ptr.x = ptr.y = -99; });
+    tabs.forEach(function (b) { b.addEventListener('click', function () { set(b.getAttribute('data-k')); }); b.addEventListener('keydown', function (e) { var k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!k) return; var j = (tabs.indexOf(b) + k + tabs.length) % tabs.length; tabs[j].focus(); set(tabs[j].getAttribute('data-k')); e.preventDefault(); }); });
+    var cp = $('#qr-copy'); if (cp) cp.addEventListener('click', function () {
+      var txt = cmdEl.textContent, done = function () { cp.textContent = 'Copied'; if (stEl) stEl.textContent = 'Command copied'; setTimeout(function () { cp.textContent = 'Copy command'; if (stEl) stEl.textContent = ''; }, 1800); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, done); else done();
+    });
+    window.addEventListener('resize', size);
+    size(); set('vcard', true); requestAnimationFrame(loop);
+  }
+
   /* ---------- misc ---------- */
   function initReveal() {
     var els = $$('.reveal'); if (!('IntersectionObserver' in window) || RM) { els.forEach(function (e) { e.classList.add('in'); }); return; }
@@ -1157,6 +1247,6 @@
     }
   }
 
-  function boot() { if (COARSE) document.documentElement.classList.add('is-coarse'); initHero(); initMini(); initPortrait(); initStage(); initPlates(); initFields(); initGaze(); initTiles(); initSignal(); initCV(); initReveal(); initLoader(); initCopy(); setLook(look); }
+  function boot() { if (COARSE) document.documentElement.classList.add('is-coarse'); initHero(); initMini(); initPortrait(); initStage(); initPlates(); initFields(); initGaze(); initTiles(); initSignal(); initCV(); initQR(); initReveal(); initLoader(); initCopy(); setLook(look); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
