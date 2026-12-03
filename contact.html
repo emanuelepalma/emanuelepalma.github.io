@@ -3,99 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact — Emanuele Palma</title>
-<meta name="description" content="Emanuele Palma — Doctoral Researcher in image processing at Tampere University. Pixels and People.">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<title>Contact | Emanuele Palma</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-
-<header class="site-header">
-  <div class="site-header__inner">
-    <a class="brand" href="index.html">
-      <span class="mark" aria-hidden="true"><i class="mark__dot mark__dot--plum"></i><i class="mark__dot mark__dot--azure"></i><i class="mark__dot mark__dot--amber"></i></span>
-      <span class="brand__name">Emanuele Palma</span>
-    </a>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <!-- <a href="work.html">Work</a> -->
-      <a href="publications.html">Publications</a>
-      <!-- <a href="notes.html">Notes</a> -->
-      <a href="about.html">About</a>
-      <a class="nav__cta" href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
-
+<body class="page-contact">
+<header class="top"><a class="brand" href="index.html"><svg width="30" height="16" viewBox="0 0 30 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="#2373F4"/><circle cx="15" cy="8" r="7" fill="#65D0F4" opacity=".95"/><circle cx="22" cy="8" r="7" fill="#F2F7A0" opacity=".95"/></svg>Emanuele Palma</a><nav aria-label="Main">
+<a href="index.html">Home</a>
+<a href="publications.html">Publications</a>
+<a href="curriculum.html">Curriculum</a>
+<a href="about.html">About</a>
+<a href="contact.html" class="is-active" aria-current="page">Contact</a>
+</nav></header>
 <main>
-  <section class="sec sec--azure">
-    <span class="scanlines" aria-hidden="true"></span>
-    <div class="wrap split split--start">
-      <div class="stack">
-        <p class="eyebrow eyebrow--cream">Contact</p>
-        <h1 class="h1 h1--sub">Let's keep talking<span class="caret">_</span></h1>
-        <p class="lede lede--cream">I believe that a successfull collaboration always starts with a simple chat. Wheter you have a project you're itching to discuss, a complex problem to solve or just want to swap stories about what it's like to trade Italy for Finland, feel free to drop me a line. I'm always up for a good conversation. Just don't ask me for directions to the nearest pizzeria; here most of them put ketchup and pineapple on pizza and trust me, you do not want that information.</p>
-        <div class="contact-details">
-          <a class="contact-details__mail" href="mailto:palma.emanuele13@gmail.com">palma.emanuele13@gmail.com</a>
-          <p>Tampere &middot; CET+1</p>
-        </div>
-      </div>
-      <div class="panel panel--dark">
-        <p class="label label--amber">Find me</p>
-        <div id="map" style="height:340px;border-radius:4px;overflow:hidden;margin:12px 0 14px;filter:saturate(0.7) contrast(1.05);"></div>
-        <p style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;opacity:0.7;margin:0 0 10px;">CIVIT (SA201)&middot;S&auml;hk&ouml;talo &middot; Korkeakoulunkatu 3 &middot; 33720 Tampere</p>
-        <a class="btn btn--amber" href="https://www.google.com/maps/dir/?api=1&amp;destination=S%C3%A4hk%C3%B6talo%2C%20Korkeakoulunkatu%203%2C%2033720%20Tampere" target="_blank" rel="noopener">Get directions</a>
-      </div>
-    </div>
-  </section>
-
+<div class="wrap"><section class="contact"><div class="contact__text"><p class="cap">Contact</p><h1>Let's keep talking</h1><p class="prose">I believe that a successful collaboration always starts with a simple chat. Whether you have a project you're itching to discuss, a complex problem to solve or just want to swap stories about what it's like to trade Italy for Finland, feel free to drop me a line. I'm always up for a good conversation. Just don't ask me for directions to the nearest pizzeria; here most of them put ketchup and pineapple on pizza and trust me, you do not want that information.</p><dl class="reach"><div><dt>Email</dt><dd><a class="mail" href="mailto:palma.emanuele13@gmail.com">palma.emanuele13@gmail.com</a></dd></div><div><dt>Location</dt><dd>Tampere, CET+1</dd></div><div><dt>Office</dt><dd>CIVIT (SA201), Sähkötalo, Korkeakoulunkatu 3, 33720 Tampere<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=S%C3%A4hk%C3%B6talo%2C%20Korkeakoulunkatu%203%2C%2033720%20Tampere">Get directions &rarr;</a></dd></div><div><dt>Elsewhere</dt><dd class="soc"><a href="https://scholar.google.com/citations?user=SxBb3SAAAAAJ&amp;hl=fi">Scholar</a><a href="https://github.com/emanuelepalma">GitHub</a><a href="https://www.linkedin.com/in/emanuelepalma13/">LinkedIn</a><a href="https://orcid.org/0000-0002-3242-3345">ORCID</a></dd></div></dl>
+<p class="copyrow"><button id="copy" class="cta" type="button" data-mail="palma.emanuele13@gmail.com">Copy email</button><span id="copy-status" class="sr" role="status" aria-live="polite"></span></p></div>
+<aside class="contact__scene"><canvas id="sig" role="img" aria-label="Animated ASCII radio tower sending rings and word packets up to an envelope that opens on arrival. Click to send a packet."></canvas><p class="cap">Sky Signal. Click to send a packet.</p></aside></section></div>
 </main>
-
-<footer class="footer">
-  <div class="wrap footer__inner">
-    <div class="footer__top">
-      <div class="brand brand--footer">
-        <span class="avatar" aria-hidden="true">
-          <span class="avatar__ep">EP</span>
-          <span class="mark mark--xs"><i class="mark__dot mark__dot--plum"></i><i class="mark__dot mark__dot--azure"></i><i class="mark__dot mark__dot--amber"></i></span>
-        </span>
-        <span>
-          <span class="brand__name brand__name--lg">Emanuele Palma</span>
-          <span class="brand__tag">Pixels and People</span>
-        </span>
-      </div>
-      <nav class="footer__links">
-        <a href="https://scholar.google.com/citations?user=SxBb3SAAAAAJ&hl=fi">Scholar</a><a href="https://github.com/emanuelepalma">GitHub</a><a href="https://www.linkedin.com/in/emanuelepalma13/">LinkedIn</a><a href="https://orcid.org/0000-0002-3242-3345">ORCID</a>
-      </nav>
-    </div>
-    <div class="footer__bottom">
-      <span>&copy; 2026 Emanuele Palma</span>
-      <span>Built and hosted on GitHub Pages</span>
-    </div>
-  </div>
-</footer>
-
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script>
-(function () {
-  var el = document.getElementById('map');
-  if (!el || !window.L) return;
-  var pos = [61.44957, 23.85578];
-  var map = L.map(el, { scrollWheelZoom: false }).setView(pos, 16);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-    attribution: '&copy; OpenStreetMap &copy; CARTO',
-    maxZoom: 19
-  }).addTo(map);
-  L.circleMarker(pos, {
-    radius: 9, color: '#F2F7A0', weight: 2,
-    fillColor: '#F2F7A0', fillOpacity: 0.85
-  }).addTo(map).bindPopup('S\u00e4hk\u00f6talo &mdash; Korkeakoulunkatu 3').openPopup();
-})();
-</script>
-<script src="js/site.js" defer></script>
+<footer class="foot"><span>Emanuele Palma &middot; Pixels and People</span><span class="soc"><a href="https://scholar.google.com/citations?user=SxBb3SAAAAAJ&amp;hl=fi">Scholar</a><a href="https://github.com/emanuelepalma">GitHub</a><a href="https://www.linkedin.com/in/emanuelepalma13/">LinkedIn</a><a href="https://orcid.org/0000-0002-3242-3345">ORCID</a></span><span>&copy; 2026 Emanuele Palma</span></footer>
+<script src="ascii.js"></script>
 </body>
 </html>

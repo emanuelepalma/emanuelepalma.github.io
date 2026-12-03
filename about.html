@@ -3,85 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About — Emanuele Palma</title>
-<meta name="description" content="Emanuele Palma — Doctoral Researcher in image processing at Tampere University. Pixels and People.">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<title>About | Emanuele Palma</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-
-<header class="site-header">
-  <div class="site-header__inner">
-    <a class="brand" href="index.html">
-      <span class="mark" aria-hidden="true"><i class="mark__dot mark__dot--plum"></i><i class="mark__dot mark__dot--azure"></i><i class="mark__dot mark__dot--amber"></i></span>
-      <span class="brand__name">Emanuele Palma</span>
-    </a>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <!-- <a href="work.html">Work</a> -->
-      <a href="publications.html">Publications</a>
-      <!-- <a href="notes.html">Notes</a> -->
-      <a href="about.html" class="is-active" aria-current="page">About</a>
-      <a class="nav__cta" href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
-
+<body class="page-about">
+<header class="top"><a class="brand" href="index.html"><svg width="30" height="16" viewBox="0 0 30 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="#2373F4"/><circle cx="15" cy="8" r="7" fill="#65D0F4" opacity=".95"/><circle cx="22" cy="8" r="7" fill="#F2F7A0" opacity=".95"/></svg>Emanuele Palma</a><nav aria-label="Main">
+<a href="index.html">Home</a>
+<a href="publications.html">Publications</a>
+<a href="curriculum.html">Curriculum</a>
+<a href="about.html" class="is-active" aria-current="page">About</a>
+<a href="contact.html">Contact</a>
+</nav></header>
 <main>
-  <section class="sec sec--night">
-    <div class="wrap split split--start">
-      <div class="stack">
-        <div class="portrait" style="width:100%;max-width:420px;aspect-ratio:1;border-radius:50%;overflow:hidden;position:relative;flex:0 0 auto;"><img src="img/portrait.png" alt="Emanuele Palma"  style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;"><span class="scanlines" aria-hidden="true"></span><span class="ph-label"></span></div>
-        <div>
-          <p class="label">Find me</p>
-          <p class="chips"><a href="https://scholar.google.com/citations?user=SxBb3SAAAAAJ&hl=fi">Scholar</a><a href="https://github.com/emanuelepalma">GitHub</a><a href="https://www.linkedin.com/in/emanuelepalma13/">LinkedIn</a><a href="https://orcid.org/0000-0002-3242-3345">ORCID</a>
-        </div>
-      </div>
-      <div class="stack">
-        <p class="eyebrow eyebrow--amber">About</p>
-        <h1 class="h1 h1--sub">Adding Reindeer to Carbonara (not yet)</h1>
-        <div class="prose">
-          <p>I'm a 34-year-old who, for the better part of three decades, was a full-time Roman; navigating ancient cobblestones, missing delayed buses and surviving a chaotic life with a certain flair was my go-to. About 10 years ago, I decided to swap the Colosseum for the cold, and I've been successfully faking it as a Finn ever since. My life is a delightful mess of cultural confusion, where I'm constantly trying to remember if I'm supposed to be sipping espresso or enduring a sauna session. The Roman in me still dreams of summer heat or chaotic football games at the stadium, but the new, faux-Finnish me has learned to appreciate the subtle art of not complaining about the weather. So, if you're looking for someone who brings a little bit of ancient history and a lot of dry humor to the table, you've got the right guy.</p>
-        </div>
-        <div class="facts">
-          <div class="fact"><p class="eyebrow eyebrow--amber">Jun 2026 — now</p><p class="fact__title">Researcher funded by the <a href="https://tekniikanedistamissaatio.fi/">Finnish Foundation for Technology Promotion</a> </p><p class="fact__sub">Tampere University</p></div>
-          <div class="fact"><p class="eyebrow eyebrow--amber">Oct 2022 - Nov 2025</p><p class="fact__title">Research Scientist</p><p class="fact__sub">Detection Technology, Espoo</p></div>
-          <div class="fact"><p class="eyebrow eyebrow--amber">Outside work</p><p class="fact__title">Videogame Lover, MTG Enthusiast</p><p class="fact__sub">Some of the hobbies I have</p></div>
-          <div class="fact"><p class="eyebrow eyebrow--amber">Languages</p><p class="fact__title">Italian, English</p><p class="fact__sub">Finnish, in progress.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
+<div class="wrap"><section class="about">
+<div class="about__pic"><div class="pwrap"><canvas id="portrait-canvas" role="img" aria-label="Portrait of Emanuele Palma rendered in ASCII. Drag the resolution slider from pixels to ASCII to the photo; hover for a lens."></canvas><img id="portrait-img" src="img/portrait.png" alt="Portrait of Emanuele Palma" ></div>
+<label class="res"><span class="lab">Resolution</span><span class="end">pixels</span><input id="res" type="range" min="0" max="100" value="62" aria-label="Resolution, from pixels to a person"><span class="end">person</span></label><p class="rescap" id="res-cap" aria-live="off"></p>
+<div class="looks looks--s" role="radiogroup" aria-label="Look"><button type="button" role="radio" aria-checked="false" data-look="ascii">ascii</button><button type="button" role="radio" aria-checked="false" data-look="dots">dots</button><button type="button" role="radio" aria-checked="false" data-look="blocks">blocks</button><button type="button" role="radio" aria-checked="false" data-look="binary">binary</button><button type="button" role="radio" aria-checked="false" data-look="words">words</button></div></div>
+<div class="about__text"><p class="cap">About</p><h1>Adding Reindeer to Carbonara (not yet)</h1><p class="prose">I'm a 34-year-old who, for the better part of three decades, was a full-time Roman; navigating ancient cobblestones, missing delayed buses and surviving a chaotic life with a certain flair was my go-to. About 10 years ago, I decided to swap the <button class="stage-btn" data-stage="colosseum" aria-pressed="false">Colosseum</button> for the <button class="stage-btn" data-stage="cold" aria-pressed="false">cold</button>, and I've been successfully faking it as a Finn ever since. My life is a delightful mess of cultural confusion, where I'm constantly trying to remember if I'm supposed to be sipping <button class="stage-btn" data-stage="espresso" aria-pressed="false">espresso</button> or enduring a <button class="stage-btn" data-stage="sauna" aria-pressed="false">sauna</button> session. The Roman in me still dreams of summer heat or chaotic football games at the stadium, but the new, faux-Finnish me has learned to appreciate the subtle art of not complaining about the weather. So, if you're looking for someone who brings a little bit of ancient history and a lot of dry humor to the table, you've got the right guy.</p>
+<div class="stage"><canvas id="stage" role="img" aria-label="Small ASCII illustration that changes with the highlighted words in the paragraph"></canvas><p class="stage__cap" id="stage-cap" aria-live="polite">Click a highlighted word above.</p></div>
+<dl class="facts"><div class="reveal"><dt>Jun 2026 to now</dt><dd>Researcher funded by the <a href="https://tekniikanedistamissaatio.fi/">Finnish Foundation for Technology Promotion</a><span>Tampere University</span></dd></div><div class="reveal"><dt>Oct 2022 - Nov 2025</dt><dd>Research Scientist<span>Detection Technology, Espoo</span></dd></div><div class="reveal"><dt>Outside work</dt><dd>Videogame Lover, MTG Enthusiast<span>Some of the hobbies I have</span></dd></div><div class="reveal"><dt>Languages</dt><dd>Italian, English<span>Finnish, in progress. <code class="loader" aria-hidden="true"></code></span></dd></div></dl><p class="linkbar"><a href="https://scholar.google.com/citations?user=SxBb3SAAAAAJ&amp;hl=fi">Scholar</a><a href="https://github.com/emanuelepalma">GitHub</a><a href="https://www.linkedin.com/in/emanuelepalma13/">LinkedIn</a><a href="https://orcid.org/0000-0002-3242-3345">ORCID</a></p></div></section></div>
 </main>
-
-<footer class="footer">
-  <div class="wrap footer__inner">
-    <div class="footer__top">
-      <div class="brand brand--footer">
-        <span class="avatar" aria-hidden="true">
-          <span class="avatar__ep">EP</span>
-          <span class="mark mark--xs"><i class="mark__dot mark__dot--plum"></i><i class="mark__dot mark__dot--azure"></i><i class="mark__dot mark__dot--amber"></i></span>
-        </span>
-        <span>
-          <span class="brand__name brand__name--lg">Emanuele Palma</span>
-          <span class="brand__tag">Pixels and People</span>
-        </span>
-      </div>
-      <nav class="footer__links">
-        <a href="https://scholar.google.com/citations?user=SxBb3SAAAAAJ&hl=fi">Scholar</a><a href="https://github.com/emanuelepalma">GitHub</a><a href="https://www.linkedin.com/in/emanuelepalma13/">LinkedIn</a><a href="https://orcid.org/0000-0002-3242-3345">ORCID</a>
-      </nav>
-    </div>
-    <div class="footer__bottom">
-      <span>&copy; 2026 Emanuele Palma</span>
-      <span>Built and hosted on GitHub Pages</span>
-    </div>
-  </div>
-</footer>
-
-<script src="js/site.js" defer></script>
+<footer class="foot"><span>Emanuele Palma &middot; Pixels and People</span><span class="soc"><a href="https://scholar.google.com/citations?user=SxBb3SAAAAAJ&amp;hl=fi">Scholar</a><a href="https://github.com/emanuelepalma">GitHub</a><a href="https://www.linkedin.com/in/emanuelepalma13/">LinkedIn</a><a href="https://orcid.org/0000-0002-3242-3345">ORCID</a></span><span>&copy; 2026 Emanuele Palma</span></footer>
+<canvas id="snow" aria-hidden="true"></canvas>
+<script src="portrait-grid.js"></script>
+<script src="ascii.js"></script>
 </body>
 </html>
